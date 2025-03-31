@@ -1,0 +1,101 @@
+{
+  "trainingTypes": [
+    {
+      "trainingTypeName": "Boxing Basics"
+    },
+    {
+      "trainingTypeName": "Aerobic Dance"
+    },
+    {
+      "trainingTypeName": "Powerlifting"
+    },
+    {
+      "trainingTypeName": "Core Conditioning"
+    },
+    {
+      "trainingTypeName": "Balance & Coordination"
+    }
+  ],
+  "trainees": [
+    {
+      "user": {
+        "firstName": "Emily",
+        "lastName": "Robinson"
+      },
+      "dateOfBirth": "1994-11-20",
+      "address": "123 Elm Street"
+    },
+    {
+      "user": {
+        "firstName": "James",
+        "lastName": "Harris"
+      },
+      "dateOfBirth": "1992-07-18",
+      "address": "456 Willow Road"
+    }
+  ],
+  "trainers": [
+    {
+      "user": {
+        "firstName": "Charlotte",
+        "lastName": "King"
+      },
+      "specialization": "Powerlifting"
+    },
+    {
+      "user": {
+        "firstName": "Henry",
+        "lastName": "Scott"
+      },
+      "specialization": "Aerobic Dance"
+    }
+  ],
+  "trainings": [
+    {
+      "trainee": {
+        "user": {
+          "firstName": "Emily",
+          "lastName": "Robinson"
+        },
+        "dateOfBirth": "1994-11-20",
+        "address": "123 Elm Street"
+      },
+      "trainer": {
+        "user": {
+          "firstName": "Henry",
+          "lastName": "Scott"
+        },
+        "specialization": "Aerobic Dance"
+      },
+      "trainingName": "Rhythm Cardio",
+      "trainingType": {
+        "trainingTypeName": "Aerobic Dance"
+      },
+      "trainingDate": "2025-06-01",
+      "trainingDurationMinutes": 40
+    },
+    {
+      "trainee": {
+        "user": {
+          "firstName": "James",
+          "lastName": "Harris"
+        },
+        "dateOfBirth": "1992-07-18",
+        "address": "456 Willow Road"
+      },
+      "trainer": {
+        "user": {
+          "firstName": "Charlotte",
+          "lastName": "King"
+        },
+        "specialization": "Powerlifting"
+      },
+      "trainingName": "Heavy Lift 101",
+      "trainingType": {
+        "trainingTypeName": "Powerlifting"
+      },
+      "trainingDate": "2025-06-08",
+      "trainingDurationMinutes": 70
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+2025-03-31 17:37:29.479 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingControllerTest]: TrainingControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:29.569 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainerControllerTest]: TrainerControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:29.959 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TraineeControllerTest]: TraineeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:30.069 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:30.086 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingTypeControllerTest]: TrainingTypeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:56.938 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingControllerTest]: TrainingControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:57.020 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainerControllerTest]: TrainerControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:57.323 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TraineeControllerTest]: TraineeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:57.416 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:37:57.430 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingTypeControllerTest]: TrainingTypeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:46:04.668 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingControllerTest]: TrainingControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:46:04.752 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainerControllerTest]: TrainerControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:46:05.076 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TraineeControllerTest]: TraineeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:46:05.163 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:46:05.179 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.TrainingTypeControllerTest]: TrainingTypeControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 17:49:43.157 [background-preinit] INFO  o.h.validator.internal.util.Version - [] HV000001: Hibernate Validator 8.0.1.Final
+2025-03-31 17:49:43.185 [main] INFO  controller.TrainingControllerTest - [] Starting TrainingControllerTest using Java 21.0.6 with PID 8652 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:49:43.186 [main] INFO  controller.TrainingControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:49:44.127 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:49:44.127 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:49:44.129 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 2 ms
+2025-03-31 17:49:44.146 [main] INFO  controller.TrainingControllerTest - [] Started TrainingControllerTest in 1.188 seconds (process running for 3.035)
+2025-03-31 17:49:44.239 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: d79c40ce-a8a6-458a-8ad8-4be83189e12e
+2025-03-31 17:49:44.246 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:49:44.262 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: d79c40ce-a8a6-458a-8ad8-4be83189e12e
+2025-03-31 17:49:44.285 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 7e27c3ec-d1e9-44ae-b80a-2a5baa603778
+2025-03-31 17:49:44.287 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:49:44.287 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 7e27c3ec-d1e9-44ae-b80a-2a5baa603778
+2025-03-31 17:49:44.297 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 14b3b2c3-7915-491b-92cf-576201959c14
+2025-03-31 17:49:44.298 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:49:44.299 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 14b3b2c3-7915-491b-92cf-576201959c14
+2025-03-31 17:49:44.337 [main] INFO  controller.TrainerControllerTest - [] Starting TrainerControllerTest using Java 21.0.6 with PID 8652 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:49:44.337 [main] INFO  controller.TrainerControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:49:44.564 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:49:44.564 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:49:44.564 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:49:44.569 [main] INFO  controller.TrainerControllerTest - [] Started TrainerControllerTest in 0.252 seconds (process running for 3.457)
+2025-03-31 17:49:44.577 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1 | Tx-ID: 290d60bc-cf37-4846-9ec9-29892cb7884f
+2025-03-31 17:49:44.578 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:49:44.580 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1 | Status: 404 | Tx-ID: 290d60bc-cf37-4846-9ec9-29892cb7884f
+2025-03-31 17:49:44.594 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainers | Tx-ID: 8cfbc137-0bd0-42c6-8673-0527790f1750
+2025-03-31 17:49:44.595 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers
+2025-03-31 17:49:44.595 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainers | Status: 404 | Tx-ID: 8cfbc137-0bd0-42c6-8673-0527790f1750
+2025-03-31 17:49:44.603 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainers/trainer1 | Tx-ID: 444dd237-92ae-4aa4-b65c-0b6d30a7729b
+2025-03-31 17:49:44.605 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:49:44.605 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainers/trainer1 | Status: 404 | Tx-ID: 444dd237-92ae-4aa4-b65c-0b6d30a7729b
+2025-03-31 17:49:44.612 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainers/trainer1 | Tx-ID: 91f16218-f075-4a1e-a78f-6dda44ef1d77
+2025-03-31 17:49:44.613 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:49:44.613 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainers/trainer1 | Status: 404 | Tx-ID: 91f16218-f075-4a1e-a78f-6dda44ef1d77
+2025-03-31 17:49:44.620 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1/trainings | Tx-ID: 41dbed13-16d3-44ff-a174-6acb6cf31d4a
+2025-03-31 17:49:44.622 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1/trainings
+2025-03-31 17:49:44.623 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1/trainings | Status: 404 | Tx-ID: 41dbed13-16d3-44ff-a174-6acb6cf31d4a
+2025-03-31 17:49:44.658 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee deletion blocked: invalid credentials for 'user1'
+2025-03-31 17:49:44.662 [main] WARN  com.rezi.rest.facade.Facade - [] Activation update failed for user 'user1' due to invalid credentials
+2025-03-31 17:49:44.665 [main] WARN  com.rezi.rest.facade.Facade - [] Trainer update failed due to incorrect credentials for user 'trainer1'
+2025-03-31 17:49:44.681 [main] WARN  com.rezi.rest.facade.Facade - [] Password update denied for user 'user1' due to incorrect current password
+2025-03-31 17:49:44.684 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee update failed due to incorrect credentials for user 'user1'
+2025-03-31 17:49:44.695 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainee credentials for user 'user1'
+2025-03-31 17:49:44.698 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainer credentials for user 'trainer1'
+2025-03-31 17:49:44.759 [main] INFO  c.rezi.rest.service.TrainerService - [] Create trainer
+2025-03-31 17:49:44.761 [main] WARN  c.rezi.rest.service.TrainerService - [] no user found
+2025-03-31 17:49:44.763 [main] INFO  c.rezi.rest.service.TrainerService - [] Updating trainer with username
+2025-03-31 17:49:44.766 [main] INFO  c.rezi.rest.service.TrainerService - [] select trainee with username
+2025-03-31 17:49:44.825 [main] INFO  c.rezi.rest.service.TrainingService - [] created Training
+2025-03-31 17:49:44.831 [main] WARN  c.rezi.rest.service.TrainingService - [] no user found
+2025-03-31 17:49:44.833 [main] INFO  c.rezi.rest.service.TrainingService - [] select trainee with username
+2025-03-31 17:49:44.856 [main] INFO  controller.TraineeControllerTest - [] Starting TraineeControllerTest using Java 21.0.6 with PID 8652 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:49:44.857 [main] INFO  controller.TraineeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:49:44.991 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:49:44.992 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:49:44.992 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:49:44.995 [main] INFO  controller.TraineeControllerTest - [] Started TraineeControllerTest in 0.153 seconds (process running for 3.883)
+2025-03-31 17:49:45.002 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainees/john | Tx-ID: d812fd07-281e-4d8e-9f4c-4945ba6c7ea1
+2025-03-31 17:49:45.004 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:49:45.007 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainees/john | Status: 404 | Tx-ID: d812fd07-281e-4d8e-9f4c-4945ba6c7ea1
+2025-03-31 17:49:45.014 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john | Tx-ID: 2987abe0-d441-4081-9e9c-8da9aae2d450
+2025-03-31 17:49:45.015 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:49:45.016 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john | Status: 404 | Tx-ID: 2987abe0-d441-4081-9e9c-8da9aae2d450
+2025-03-31 17:49:45.025 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainees | Tx-ID: 8d691b53-8c31-465e-95e6-f548c8dd0fa6
+2025-03-31 17:49:45.026 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees
+2025-03-31 17:49:45.026 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainees | Status: 404 | Tx-ID: 8d691b53-8c31-465e-95e6-f548c8dd0fa6
+2025-03-31 17:49:45.032 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/trainings | Tx-ID: 04471db5-dae7-4b2d-8bb2-b9795e3d1084
+2025-03-31 17:49:45.033 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/trainings
+2025-03-31 17:49:45.034 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/trainings | Status: 404 | Tx-ID: 04471db5-dae7-4b2d-8bb2-b9795e3d1084
+2025-03-31 17:49:45.040 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [DELETE] /trainees/john | Tx-ID: c5e740cd-32ed-494b-9e7f-460e973ded39
+2025-03-31 17:49:45.041 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:49:45.042 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [DELETE] /trainees/john | Status: 404 | Tx-ID: c5e740cd-32ed-494b-9e7f-460e973ded39
+2025-03-31 17:49:45.066 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainees/john | Tx-ID: ff025f74-eb59-4841-9fc3-25669ca5b800
+2025-03-31 17:49:45.068 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:49:45.069 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainees/john | Status: 404 | Tx-ID: ff025f74-eb59-4841-9fc3-25669ca5b800
+2025-03-31 17:49:45.077 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/unassigned-trainers | Tx-ID: 9c0fdbfe-0a10-4aff-aca6-8515ad7665d2
+2025-03-31 17:49:45.079 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/unassigned-trainers
+2025-03-31 17:49:45.080 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/unassigned-trainers | Status: 404 | Tx-ID: 9c0fdbfe-0a10-4aff-aca6-8515ad7665d2
+2025-03-31 17:49:45.222 [main] INFO  controller.AuthControllerTest - [] Starting AuthControllerTest using Java 21.0.6 with PID 8652 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:49:45.222 [main] INFO  controller.AuthControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:49:45.384 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:49:45.384 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:49:45.384 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:49:45.388 [main] INFO  controller.AuthControllerTest - [] Started AuthControllerTest in 0.183 seconds (process running for 4.276)
+2025-03-31 17:49:45.395 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /auth/login | Tx-ID: 7706aed4-e558-41b4-9db2-2452044aa043
+2025-03-31 17:49:45.496 [main] INFO  com.rezi.rest.api.AuthController - [] User login attempt: matt
+2025-03-31 17:49:45.496 [main] WARN  com.rezi.rest.api.AuthController - [] Authentication failed for: matt
+2025-03-31 17:49:45.498 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /auth/login | Status: 401 | Tx-ID: 7706aed4-e558-41b4-9db2-2452044aa043
+2025-03-31 17:49:45.505 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /auth/change-password | Tx-ID: a847fb0a-6259-43b4-8fd5-ab83be88fa26
+2025-03-31 17:49:45.509 [main] INFO  com.rezi.rest.api.AuthController - [] Request to change password for user: lucas
+2025-03-31 17:49:45.509 [main] INFO  com.rezi.rest.api.AuthController - [] Password update successful for: lucas
+2025-03-31 17:49:45.511 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /auth/change-password | Status: 200 | Tx-ID: a847fb0a-6259-43b4-8fd5-ab83be88fa26
+2025-03-31 17:49:45.518 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /auth/change-password | Tx-ID: acf6b952-6e13-4c4a-b51c-7aeb285a561b
+2025-03-31 17:49:45.518 [main] INFO  com.rezi.rest.api.AuthController - [] Request to change password for user: lucas
+2025-03-31 17:49:45.519 [main] WARN  com.rezi.rest.api.AuthController - [] Password update error for lucas: Old password is incorrect
+2025-03-31 17:49:45.519 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /auth/change-password | Status: 400 | Tx-ID: acf6b952-6e13-4c4a-b51c-7aeb285a561b
+2025-03-31 17:49:45.525 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /auth/login | Tx-ID: 78e743b8-46d3-40fc-9af2-e1ee7b3eed4d
+2025-03-31 17:49:45.526 [main] INFO  com.rezi.rest.api.AuthController - [] User login attempt: alex
+2025-03-31 17:49:45.526 [main] INFO  com.rezi.rest.api.AuthController - [] User authenticated: alex
+2025-03-31 17:49:45.527 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /auth/login | Status: 200 | Tx-ID: 78e743b8-46d3-40fc-9af2-e1ee7b3eed4d
+2025-03-31 17:49:45.555 [main] INFO  c.TrainingTypeControllerTest - [] Starting TrainingTypeControllerTest using Java 21.0.6 with PID 8652 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:49:45.555 [main] INFO  c.TrainingTypeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:49:45.681 [main] WARN  o.s.w.c.s.GenericWebApplicationContext - [] Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [C:\Users\Rezus\Desktop\REST\target\classes\com\rezi\rest\api\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.rezi.rest.service.UserService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2025-03-31 17:49:45.683 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - [] 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-03-31 17:49:45.700 [main] ERROR o.s.b.d.LoggingFailureAnalysisReporter - [] 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of constructor in com.rezi.rest.api.AuthController required a bean of type 'com.rezi.rest.service.UserService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'com.rezi.rest.service.UserService' in your configuration.
+
+2025-03-31 17:49:45.704 [main] WARN  o.s.test.context.TestContextManager - [] Caught exception while allowing TestExecutionListener [org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener] to prepare test instance [controller.TrainingTypeControllerTest@445f6aa7]
+java.lang.IllegalStateException: Failed to load ApplicationContext for [WebMergedContextConfiguration@3052395d testClass = controller.TrainingTypeControllerTest, locations = [], classes = [com.rezi.rest.Main], contextInitializerClasses = [], activeProfiles = [], propertySourceDescriptors = [], propertySourceProperties = ["org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTestContextBootstrapper=true"], contextCustomizers = [[ImportsContextCustomizer@a2ca681 key = [org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration, org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.HttpEncodingAutoConfiguration, org.springframework.boot.autoconfigure.validation.ValidationAutoConfiguration, org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration, org.springframework.boot.autoconfigure.hateoas.HypermediaAutoConfiguration, org.springframework.boot.autoconfigure.data.web.SpringDataWebAutoConfiguration, org.springframework.boot.autoconfigure.jackson.JacksonAutoConfiguration, org.springframework.boot.test.autoconfigure.web.reactive.WebTestClientAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.SecurityFilterAutoConfiguration, org.springframework.boot.autoconfigure.http.HttpMessageConvertersAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.client.servlet.OAuth2ClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcSecurityConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebClientAutoConfiguration, org.springframework.boot.test.autoconfigure.web.servlet.MockMvcWebDriverAutoConfiguration, org.springframework.boot.autoconfigure.thymeleaf.ThymeleafAutoConfiguration, org.springframework.boot.autoconfigure.gson.GsonAutoConfiguration, org.springframework.boot.autoconfigure.jsonb.JsonbAutoConfiguration, org.springframework.boot.autoconfigure.freemarker.FreeMarkerAutoConfiguration, org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration, org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration, org.springframework.boot.autoconfigure.security.oauth2.resource.servlet.OAuth2ResourceServerAutoConfiguration, org.springframework.boot.autoconfigure.groovy.template.GroovyTemplateAutoConfiguration, org.springframework.boot.autoconfigure.mustache.MustacheAutoConfiguration]], org.springframework.boot.test.context.filter.ExcludeFilterContextCustomizer@3bddc676, org.springframework.boot.test.json.DuplicateJsonObjectContextCustomizerFactory$DuplicateJsonObjectContextCustomizer@320a8ebf, org.springframework.boot.test.mock.mockito.MockitoContextCustomizer@ff6a37a9, org.springframework.boot.test.autoconfigure.OverrideAutoConfigurationContextCustomizerFactory$DisableAutoConfigurationContextCustomizer@7915bca3, org.springframework.boot.test.autoconfigure.actuate.observability.ObservabilityContextCustomizerFactory$DisableObservabilityContextCustomizer@1f, org.springframework.boot.test.autoconfigure.filter.TypeExcludeFiltersContextCustomizer@a85825a6, org.springframework.boot.test.autoconfigure.properties.PropertyMappingContextCustomizer@9aa8fa9, org.springframework.boot.test.autoconfigure.web.servlet.WebDriverContextCustomizer@5300cac, org.springframework.boot.test.context.SpringBootTestAnnotation@4048cfd], resourceBasePath = "src/main/webapp", contextLoader = org.springframework.boot.test.context.SpringBootContextLoader, parent = null]
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:180)
+	at org.springframework.test.context.support.DefaultTestContext.getApplicationContext(DefaultTestContext.java:130)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.postProcessFields(MockitoTestExecutionListener.java:110)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.injectFields(MockitoTestExecutionListener.java:94)
+	at org.springframework.boot.test.mock.mockito.MockitoTestExecutionListener.prepareTestInstance(MockitoTestExecutionListener.java:61)
+	at org.springframework.test.context.TestContextManager.prepareTestInstance(TestContextManager.java:260)
+	at org.springframework.test.context.junit.jupiter.SpringExtension.postProcessTestInstance(SpringExtension.java:163)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$10(ClassBasedTestDescriptor.java:378)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.executeAndMaskThrowable(ClassBasedTestDescriptor.java:383)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$invokeTestInstancePostProcessors$11(ClassBasedTestDescriptor.java:378)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.forEachRemaining(StreamSpliterators.java:310)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:735)
+	at java.base/java.util.stream.Streams$ConcatSpliterator.forEachRemaining(Streams.java:734)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.invokeTestInstancePostProcessors(ClassBasedTestDescriptor.java:377)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$instantiateAndPostProcessTestInstance$6(ClassBasedTestDescriptor.java:290)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.instantiateAndPostProcessTestInstance(ClassBasedTestDescriptor.java:289)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$4(ClassBasedTestDescriptor.java:279)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.junit.jupiter.engine.descriptor.ClassBasedTestDescriptor.lambda$testInstancesProvider$5(ClassBasedTestDescriptor.java:278)
+	at org.junit.jupiter.engine.execution.TestInstancesProvider.getTestInstances(TestInstancesProvider.java:31)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$prepare$0(TestMethodTestDescriptor.java:106)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:105)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.prepare(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$prepare$2(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.prepare(NodeTestTask.java:123)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [C:\Users\Rezus\Desktop\REST\target\classes\com\rezi\rest\api\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.rezi.rest.service.UserService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:795)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:237)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1375)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1212)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:562)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:971)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.test.context.SpringBootContextLoader.lambda$loadContext$3(SpringBootContextLoader.java:137)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:58)
+	at org.springframework.util.function.ThrowingSupplier.get(ThrowingSupplier.java:46)
+	at org.springframework.boot.SpringApplication.withHook(SpringApplication.java:1454)
+	at org.springframework.boot.test.context.SpringBootContextLoader$ContextLoaderHook.run(SpringBootContextLoader.java:552)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:137)
+	at org.springframework.boot.test.context.SpringBootContextLoader.loadContext(SpringBootContextLoader.java:108)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContextInternal(DefaultCacheAwareContextLoaderDelegate.java:225)
+	at org.springframework.test.context.cache.DefaultCacheAwareContextLoaderDelegate.loadContext(DefaultCacheAwareContextLoaderDelegate.java:152)
+	... 73 common frames omitted
+Caused by: org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.rezi.rest.service.UserService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.raiseNoMatchingBeanFound(DefaultListableBeanFactory.java:1880)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1406)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1353)
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:904)
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:782)
+	... 97 common frames omitted
+2025-03-31 17:55:18.828 [background-preinit] INFO  o.h.validator.internal.util.Version - [] HV000001: Hibernate Validator 8.0.1.Final
+2025-03-31 17:55:18.860 [main] INFO  controller.TrainingControllerTest - [] Starting TrainingControllerTest using Java 21.0.6 with PID 328 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:55:18.861 [main] INFO  controller.TrainingControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:55:19.867 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:55:19.867 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:55:19.868 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 17:55:19.887 [main] INFO  controller.TrainingControllerTest - [] Started TrainingControllerTest in 1.271 seconds (process running for 3.09)
+2025-03-31 17:55:19.977 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 0b50ddd6-eb92-4ebd-ab6c-e48cf08c3c0e
+2025-03-31 17:55:19.983 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:55:20.001 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 0b50ddd6-eb92-4ebd-ab6c-e48cf08c3c0e
+2025-03-31 17:55:20.022 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 11936b89-c085-4e7c-aaf7-9e85ff698565
+2025-03-31 17:55:20.023 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:55:20.024 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 11936b89-c085-4e7c-aaf7-9e85ff698565
+2025-03-31 17:55:20.034 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 62390f09-7810-4eef-bccb-926b39538f9e
+2025-03-31 17:55:20.036 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 17:55:20.037 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 62390f09-7810-4eef-bccb-926b39538f9e
+2025-03-31 17:55:20.071 [main] INFO  controller.TrainerControllerTest - [] Starting TrainerControllerTest using Java 21.0.6 with PID 328 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:55:20.071 [main] INFO  controller.TrainerControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:55:20.270 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:55:20.270 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:55:20.270 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:55:20.276 [main] INFO  controller.TrainerControllerTest - [] Started TrainerControllerTest in 0.222 seconds (process running for 3.479)
+2025-03-31 17:55:20.282 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1 | Tx-ID: f365515a-ff11-4772-b3f3-60535edc640e
+2025-03-31 17:55:20.283 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:55:20.286 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1 | Status: 404 | Tx-ID: f365515a-ff11-4772-b3f3-60535edc640e
+2025-03-31 17:55:20.300 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainers | Tx-ID: 9b4a5f27-c38c-4088-9d18-fdd1f69d6bde
+2025-03-31 17:55:20.301 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers
+2025-03-31 17:55:20.302 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainers | Status: 404 | Tx-ID: 9b4a5f27-c38c-4088-9d18-fdd1f69d6bde
+2025-03-31 17:55:20.311 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainers/trainer1 | Tx-ID: 7971128a-03cc-4c7a-83bd-49982253c0d0
+2025-03-31 17:55:20.312 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:55:20.313 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainers/trainer1 | Status: 404 | Tx-ID: 7971128a-03cc-4c7a-83bd-49982253c0d0
+2025-03-31 17:55:20.320 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainers/trainer1 | Tx-ID: bd4d880a-3ef3-42df-a668-2b1042e4e220
+2025-03-31 17:55:20.321 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 17:55:20.322 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainers/trainer1 | Status: 404 | Tx-ID: bd4d880a-3ef3-42df-a668-2b1042e4e220
+2025-03-31 17:55:20.329 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1/trainings | Tx-ID: 22e4525d-d2b2-4b87-ba7d-70753970cc73
+2025-03-31 17:55:20.330 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1/trainings
+2025-03-31 17:55:20.330 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1/trainings | Status: 404 | Tx-ID: 22e4525d-d2b2-4b87-ba7d-70753970cc73
+2025-03-31 17:55:20.371 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee deletion blocked: invalid credentials for 'user1'
+2025-03-31 17:55:20.377 [main] WARN  com.rezi.rest.facade.Facade - [] Activation update failed for user 'user1' due to invalid credentials
+2025-03-31 17:55:20.380 [main] WARN  com.rezi.rest.facade.Facade - [] Trainer update failed due to incorrect credentials for user 'trainer1'
+2025-03-31 17:55:20.397 [main] WARN  com.rezi.rest.facade.Facade - [] Password update denied for user 'user1' due to incorrect current password
+2025-03-31 17:55:20.401 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee update failed due to incorrect credentials for user 'user1'
+2025-03-31 17:55:20.411 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainee credentials for user 'user1'
+2025-03-31 17:55:20.414 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainer credentials for user 'trainer1'
+2025-03-31 17:55:20.483 [main] INFO  c.rezi.rest.service.TrainerService - [] Create trainer
+2025-03-31 17:55:20.486 [main] WARN  c.rezi.rest.service.TrainerService - [] no user found
+2025-03-31 17:55:20.488 [main] INFO  c.rezi.rest.service.TrainerService - [] Updating trainer with username
+2025-03-31 17:55:20.491 [main] INFO  c.rezi.rest.service.TrainerService - [] select trainee with username
+2025-03-31 17:55:20.549 [main] INFO  c.rezi.rest.service.TrainingService - [] created Training
+2025-03-31 17:55:20.555 [main] WARN  c.rezi.rest.service.TrainingService - [] no user found
+2025-03-31 17:55:20.558 [main] INFO  c.rezi.rest.service.TrainingService - [] select trainee with username
+2025-03-31 17:55:20.583 [main] INFO  controller.TraineeControllerTest - [] Starting TraineeControllerTest using Java 21.0.6 with PID 328 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:55:20.583 [main] INFO  controller.TraineeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:55:20.735 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:55:20.735 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:55:20.735 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:55:20.739 [main] INFO  controller.TraineeControllerTest - [] Started TraineeControllerTest in 0.172 seconds (process running for 3.943)
+2025-03-31 17:55:20.747 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainees/john | Tx-ID: 7fd18a63-47d8-4b74-acc2-1e20fc8b3de3
+2025-03-31 17:55:20.748 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:55:20.750 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainees/john | Status: 404 | Tx-ID: 7fd18a63-47d8-4b74-acc2-1e20fc8b3de3
+2025-03-31 17:55:20.757 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john | Tx-ID: ca317c8e-d309-453f-ac2a-5b4ea87698f8
+2025-03-31 17:55:20.758 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:55:20.758 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john | Status: 404 | Tx-ID: ca317c8e-d309-453f-ac2a-5b4ea87698f8
+2025-03-31 17:55:20.765 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainees | Tx-ID: 157491d2-3a8e-49bd-b874-2bc35e90cbbc
+2025-03-31 17:55:20.766 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees
+2025-03-31 17:55:20.767 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainees | Status: 404 | Tx-ID: 157491d2-3a8e-49bd-b874-2bc35e90cbbc
+2025-03-31 17:55:20.772 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/trainings | Tx-ID: ab249fe1-ca77-46f3-83c4-4ce435938b97
+2025-03-31 17:55:20.773 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/trainings
+2025-03-31 17:55:20.774 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/trainings | Status: 404 | Tx-ID: ab249fe1-ca77-46f3-83c4-4ce435938b97
+2025-03-31 17:55:20.779 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [DELETE] /trainees/john | Tx-ID: a70d10da-5792-402d-8614-7937ff2a1bcf
+2025-03-31 17:55:20.780 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:55:20.781 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [DELETE] /trainees/john | Status: 404 | Tx-ID: a70d10da-5792-402d-8614-7937ff2a1bcf
+2025-03-31 17:55:20.787 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainees/john | Tx-ID: 956f76a1-a381-43cd-84e4-0f31d7e446c3
+2025-03-31 17:55:20.788 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 17:55:20.789 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainees/john | Status: 404 | Tx-ID: 956f76a1-a381-43cd-84e4-0f31d7e446c3
+2025-03-31 17:55:20.795 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/unassigned-trainers | Tx-ID: fe8ccaca-76b2-4411-a17e-3fc3464aa824
+2025-03-31 17:55:20.797 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/unassigned-trainers
+2025-03-31 17:55:20.797 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/unassigned-trainers | Status: 404 | Tx-ID: fe8ccaca-76b2-4411-a17e-3fc3464aa824
+2025-03-31 17:55:20.917 [main] INFO  controller.AuthControllerTest - [] Starting AuthControllerTest using Java 21.0.6 with PID 328 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:55:20.917 [main] INFO  controller.AuthControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:55:21.065 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:55:21.065 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:55:21.066 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 17:55:21.070 [main] INFO  controller.AuthControllerTest - [] Started AuthControllerTest in 0.177 seconds (process running for 4.274)
+2025-03-31 17:55:21.077 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /auth/login | Tx-ID: 40f3790e-ecb9-45f5-a530-6c3a51b818d1
+2025-03-31 17:55:21.171 [main] INFO  com.rezi.rest.api.AuthController - [] User login attempt: matt
+2025-03-31 17:55:21.171 [main] WARN  com.rezi.rest.api.AuthController - [] Authentication failed for: matt
+2025-03-31 17:55:21.173 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /auth/login | Status: 401 | Tx-ID: 40f3790e-ecb9-45f5-a530-6c3a51b818d1
+2025-03-31 17:55:21.180 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /auth/change-password | Tx-ID: f7589d39-b5a4-4af2-99bc-57cf7c9ca47a
+2025-03-31 17:55:21.183 [main] INFO  com.rezi.rest.api.AuthController - [] Request to change password for user: lucas
+2025-03-31 17:55:21.183 [main] INFO  com.rezi.rest.api.AuthController - [] Password update successful for: lucas
+2025-03-31 17:55:21.184 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /auth/change-password | Status: 200 | Tx-ID: f7589d39-b5a4-4af2-99bc-57cf7c9ca47a
+2025-03-31 17:55:21.191 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /auth/change-password | Tx-ID: fb80525d-bac4-480d-a040-7556ee36030e
+2025-03-31 17:55:21.192 [main] INFO  com.rezi.rest.api.AuthController - [] Request to change password for user: lucas
+2025-03-31 17:55:21.192 [main] WARN  com.rezi.rest.api.AuthController - [] Password update error for lucas: Old password is incorrect
+2025-03-31 17:55:21.193 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /auth/change-password | Status: 400 | Tx-ID: fb80525d-bac4-480d-a040-7556ee36030e
+2025-03-31 17:55:21.200 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /auth/login | Tx-ID: 95ce83b5-1fe0-4b90-8176-5ebb587dbbc8
+2025-03-31 17:55:21.201 [main] INFO  com.rezi.rest.api.AuthController - [] User login attempt: alex
+2025-03-31 17:55:21.201 [main] INFO  com.rezi.rest.api.AuthController - [] User authenticated: alex
+2025-03-31 17:55:21.202 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /auth/login | Status: 200 | Tx-ID: 95ce83b5-1fe0-4b90-8176-5ebb587dbbc8
+2025-03-31 17:55:21.223 [main] INFO  c.TrainingTypeControllerTest - [] Starting TrainingTypeControllerTest using Java 21.0.6 with PID 328 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 17:55:21.223 [main] INFO  c.TrainingTypeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 17:55:21.385 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 17:55:21.385 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 17:55:21.385 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 17:55:21.389 [main] INFO  c.TrainingTypeControllerTest - [] Started TrainingTypeControllerTest in 0.178 seconds (process running for 4.592)
+2025-03-31 17:55:21.392 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /training-types | Tx-ID: 8162da84-517c-4316-9b1c-314c829f47d0
+2025-03-31 17:55:21.395 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /training-types | Status: 200 | Tx-ID: 8162da84-517c-4316-9b1c-314c829f47d0
+2025-03-31 18:03:32.764 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 18:46:38.401 [background-preinit] INFO  o.h.validator.internal.util.Version - [] HV000001: Hibernate Validator 8.0.1.Final
+2025-03-31 18:46:38.429 [main] INFO  controller.TrainingControllerTest - [] Starting TrainingControllerTest using Java 21.0.6 with PID 16464 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:46:38.430 [main] INFO  controller.TrainingControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:46:39.999 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:46:39.999 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:46:40.000 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:46:40.019 [main] INFO  controller.TrainingControllerTest - [] Started TrainingControllerTest in 1.834 seconds (process running for 2.866)
+2025-03-31 18:46:40.128 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 348af1b9-1bbc-4da5-9e96-7403245fdb1d
+2025-03-31 18:46:40.138 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:46:40.158 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 348af1b9-1bbc-4da5-9e96-7403245fdb1d
+2025-03-31 18:46:40.192 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 4b7cfe3b-abff-4afc-9c5a-14b25655eb58
+2025-03-31 18:46:40.194 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:46:40.194 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 4b7cfe3b-abff-4afc-9c5a-14b25655eb58
+2025-03-31 18:46:40.205 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: c16a2c39-d246-45fe-ab82-6304d1902191
+2025-03-31 18:46:40.207 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:46:40.207 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: c16a2c39-d246-45fe-ab82-6304d1902191
+2025-03-31 18:46:40.249 [main] INFO  controller.TrainerControllerTest - [] Starting TrainerControllerTest using Java 21.0.6 with PID 16464 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:46:40.249 [main] INFO  controller.TrainerControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:46:40.478 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:46:40.479 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:46:40.479 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 18:46:40.483 [main] INFO  controller.TrainerControllerTest - [] Started TrainerControllerTest in 0.255 seconds (process running for 3.33)
+2025-03-31 18:46:40.491 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1 | Tx-ID: 055d011d-06d4-4cba-b1e8-60ab26ddbaa3
+2025-03-31 18:46:40.492 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:46:40.494 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1 | Status: 404 | Tx-ID: 055d011d-06d4-4cba-b1e8-60ab26ddbaa3
+2025-03-31 18:46:40.509 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainers | Tx-ID: a26d2db3-fd13-499f-9077-0367423a4cd7
+2025-03-31 18:46:40.511 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers
+2025-03-31 18:46:40.511 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainers | Status: 404 | Tx-ID: a26d2db3-fd13-499f-9077-0367423a4cd7
+2025-03-31 18:46:40.520 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainers/trainer1 | Tx-ID: 5ad0281c-99cb-4a32-86d6-465772ec4185
+2025-03-31 18:46:40.521 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:46:40.522 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainers/trainer1 | Status: 404 | Tx-ID: 5ad0281c-99cb-4a32-86d6-465772ec4185
+2025-03-31 18:46:40.531 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainers/trainer1 | Tx-ID: 98a6a1f3-9c9a-4d9d-aaa6-2fb66135c1ef
+2025-03-31 18:46:40.532 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:46:40.533 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainers/trainer1 | Status: 404 | Tx-ID: 98a6a1f3-9c9a-4d9d-aaa6-2fb66135c1ef
+2025-03-31 18:46:40.541 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1/trainings | Tx-ID: 083c8f22-f3c1-45e7-a4f9-3c548397ea9d
+2025-03-31 18:46:40.543 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1/trainings
+2025-03-31 18:46:40.544 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1/trainings | Status: 404 | Tx-ID: 083c8f22-f3c1-45e7-a4f9-3c548397ea9d
+2025-03-31 18:46:40.573 [main] INFO  controller.TraineeControllerTest - [] Starting TraineeControllerTest using Java 21.0.6 with PID 16464 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:46:40.573 [main] INFO  controller.TraineeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:46:40.753 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:46:40.753 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:46:40.754 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:46:40.758 [main] INFO  controller.TraineeControllerTest - [] Started TraineeControllerTest in 0.2 seconds (process running for 3.605)
+2025-03-31 18:46:40.774 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainees/john | Tx-ID: 40508488-7799-42b9-b2d1-d8a174f80cd1
+2025-03-31 18:46:40.776 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:46:40.779 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainees/john | Status: 404 | Tx-ID: 40508488-7799-42b9-b2d1-d8a174f80cd1
+2025-03-31 18:46:40.786 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john | Tx-ID: 53028753-08a9-40a6-9ab4-65166f8a9267
+2025-03-31 18:46:40.787 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:46:40.787 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john | Status: 404 | Tx-ID: 53028753-08a9-40a6-9ab4-65166f8a9267
+2025-03-31 18:46:40.797 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainees | Tx-ID: fea029ab-e1f2-4422-95aa-1895990693e1
+2025-03-31 18:46:40.798 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees
+2025-03-31 18:46:40.798 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainees | Status: 404 | Tx-ID: fea029ab-e1f2-4422-95aa-1895990693e1
+2025-03-31 18:46:40.804 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/trainings | Tx-ID: 8dd25172-1be0-4ccf-a2cb-3bfbc396171a
+2025-03-31 18:46:40.805 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/trainings
+2025-03-31 18:46:40.806 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/trainings | Status: 404 | Tx-ID: 8dd25172-1be0-4ccf-a2cb-3bfbc396171a
+2025-03-31 18:46:40.824 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [DELETE] /trainees/john | Tx-ID: 19c532f5-eaa8-402a-bdfa-a518d51fa59c
+2025-03-31 18:46:40.826 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:46:40.826 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [DELETE] /trainees/john | Status: 404 | Tx-ID: 19c532f5-eaa8-402a-bdfa-a518d51fa59c
+2025-03-31 18:46:40.833 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainees/john | Tx-ID: 44f993bc-903a-422e-9620-7cdfc9560806
+2025-03-31 18:46:40.834 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:46:40.835 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainees/john | Status: 404 | Tx-ID: 44f993bc-903a-422e-9620-7cdfc9560806
+2025-03-31 18:46:40.842 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/unassigned-trainers | Tx-ID: d523037e-7f21-4364-a93b-64aa1bee678b
+2025-03-31 18:46:40.843 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/unassigned-trainers
+2025-03-31 18:46:40.844 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/unassigned-trainers | Status: 404 | Tx-ID: d523037e-7f21-4364-a93b-64aa1bee678b
+2025-03-31 18:46:40.850 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 18:46:40.890 [main] INFO  c.TrainingTypeControllerTest - [] Starting TrainingTypeControllerTest using Java 21.0.6 with PID 16464 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:46:40.890 [main] INFO  c.TrainingTypeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:46:41.162 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:46:41.162 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:46:41.163 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:46:41.167 [main] INFO  c.TrainingTypeControllerTest - [] Started TrainingTypeControllerTest in 0.294 seconds (process running for 4.014)
+2025-03-31 18:46:41.173 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /training-types | Tx-ID: dc985800-00b6-4d3e-83fc-618421bd6213
+2025-03-31 18:46:41.183 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /training-types | Status: 200 | Tx-ID: dc985800-00b6-4d3e-83fc-618421bd6213
+2025-03-31 18:46:58.791 [background-preinit] INFO  o.h.validator.internal.util.Version - [] HV000001: Hibernate Validator 8.0.1.Final
+2025-03-31 18:46:58.822 [main] INFO  controller.TrainingControllerTest - [] Starting TrainingControllerTest using Java 21.0.6 with PID 17036 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:46:58.823 [main] INFO  controller.TrainingControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:46:59.920 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:46:59.920 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:46:59.921 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:46:59.943 [main] INFO  controller.TrainingControllerTest - [] Started TrainingControllerTest in 1.364 seconds (process running for 3.418)
+2025-03-31 18:47:00.040 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: e307e1f4-1009-44a4-acd6-1c1407f27b30
+2025-03-31 18:47:00.047 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:47:00.064 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: e307e1f4-1009-44a4-acd6-1c1407f27b30
+2025-03-31 18:47:00.088 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: 7c928df2-9b71-410a-9be4-6bf0cecfa3f6
+2025-03-31 18:47:00.089 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:47:00.090 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: 7c928df2-9b71-410a-9be4-6bf0cecfa3f6
+2025-03-31 18:47:00.099 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: ab73f81e-c2ad-4127-9b46-418d317cbc51
+2025-03-31 18:47:00.100 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:47:00.101 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: ab73f81e-c2ad-4127-9b46-418d317cbc51
+2025-03-31 18:47:00.144 [main] INFO  controller.TrainerControllerTest - [] Starting TrainerControllerTest using Java 21.0.6 with PID 17036 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:47:00.144 [main] INFO  controller.TrainerControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:47:00.380 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:47:00.380 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:47:00.381 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:47:00.385 [main] INFO  controller.TrainerControllerTest - [] Started TrainerControllerTest in 0.263 seconds (process running for 3.861)
+2025-03-31 18:47:00.391 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1 | Tx-ID: 9b1dde43-8960-4837-afa3-da9ad03eb975
+2025-03-31 18:47:00.393 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:47:00.395 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1 | Status: 404 | Tx-ID: 9b1dde43-8960-4837-afa3-da9ad03eb975
+2025-03-31 18:47:00.408 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainers | Tx-ID: 62f3f72b-2dcc-4eda-815a-31d2d96c2808
+2025-03-31 18:47:00.410 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers
+2025-03-31 18:47:00.410 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainers | Status: 404 | Tx-ID: 62f3f72b-2dcc-4eda-815a-31d2d96c2808
+2025-03-31 18:47:00.418 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainers/trainer1 | Tx-ID: 68fd817e-834b-48c1-9f58-07aca13b9421
+2025-03-31 18:47:00.419 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:47:00.419 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainers/trainer1 | Status: 404 | Tx-ID: 68fd817e-834b-48c1-9f58-07aca13b9421
+2025-03-31 18:47:00.426 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainers/trainer1 | Tx-ID: a1e2ae8a-6bb7-4be7-bd03-8392941953af
+2025-03-31 18:47:00.427 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:47:00.428 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainers/trainer1 | Status: 404 | Tx-ID: a1e2ae8a-6bb7-4be7-bd03-8392941953af
+2025-03-31 18:47:00.434 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1/trainings | Tx-ID: aa058a73-1ada-4c70-9abf-71698bf03927
+2025-03-31 18:47:00.435 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1/trainings
+2025-03-31 18:47:00.436 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1/trainings | Status: 404 | Tx-ID: aa058a73-1ada-4c70-9abf-71698bf03927
+2025-03-31 18:47:00.476 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee deletion blocked: invalid credentials for 'user1'
+2025-03-31 18:47:00.482 [main] WARN  com.rezi.rest.facade.Facade - [] Activation update failed for user 'user1' due to invalid credentials
+2025-03-31 18:47:00.486 [main] WARN  com.rezi.rest.facade.Facade - [] Trainer update failed due to incorrect credentials for user 'trainer1'
+2025-03-31 18:47:00.506 [main] WARN  com.rezi.rest.facade.Facade - [] Password update denied for user 'user1' due to incorrect current password
+2025-03-31 18:47:00.510 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee update failed due to incorrect credentials for user 'user1'
+2025-03-31 18:47:00.526 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainee credentials for user 'user1'
+2025-03-31 18:47:00.529 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainer credentials for user 'trainer1'
+2025-03-31 18:47:00.612 [main] INFO  c.rezi.rest.service.TrainerService - [] Create trainer
+2025-03-31 18:47:00.615 [main] WARN  c.rezi.rest.service.TrainerService - [] no user found
+2025-03-31 18:47:00.617 [main] INFO  c.rezi.rest.service.TrainerService - [] Updating trainer with username
+2025-03-31 18:47:00.620 [main] INFO  c.rezi.rest.service.TrainerService - [] select trainee with username
+2025-03-31 18:47:00.691 [main] INFO  c.rezi.rest.service.TrainingService - [] created Training
+2025-03-31 18:47:00.698 [main] WARN  c.rezi.rest.service.TrainingService - [] no user found
+2025-03-31 18:47:00.701 [main] INFO  c.rezi.rest.service.TrainingService - [] select trainee with username
+2025-03-31 18:47:00.733 [main] INFO  controller.TraineeControllerTest - [] Starting TraineeControllerTest using Java 21.0.6 with PID 17036 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:47:00.733 [main] INFO  controller.TraineeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:47:00.919 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:47:00.920 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:47:00.920 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 18:47:00.925 [main] INFO  controller.TraineeControllerTest - [] Started TraineeControllerTest in 0.21 seconds (process running for 4.401)
+2025-03-31 18:47:00.933 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainees/john | Tx-ID: a032898c-cbaa-49fa-ab77-b1db46763444
+2025-03-31 18:47:00.934 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:47:00.937 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainees/john | Status: 404 | Tx-ID: a032898c-cbaa-49fa-ab77-b1db46763444
+2025-03-31 18:47:00.943 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john | Tx-ID: 415c4dce-12b6-4a9b-bd32-8ffb0e434384
+2025-03-31 18:47:00.944 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:47:00.945 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john | Status: 404 | Tx-ID: 415c4dce-12b6-4a9b-bd32-8ffb0e434384
+2025-03-31 18:47:00.953 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainees | Tx-ID: b8961c1f-4c8a-431a-9a93-e9722e49b1b4
+2025-03-31 18:47:00.954 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees
+2025-03-31 18:47:00.955 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainees | Status: 404 | Tx-ID: b8961c1f-4c8a-431a-9a93-e9722e49b1b4
+2025-03-31 18:47:00.960 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/trainings | Tx-ID: 9465005b-ea48-478f-95a7-d69d0c739e1a
+2025-03-31 18:47:00.961 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/trainings
+2025-03-31 18:47:00.962 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/trainings | Status: 404 | Tx-ID: 9465005b-ea48-478f-95a7-d69d0c739e1a
+2025-03-31 18:47:00.968 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [DELETE] /trainees/john | Tx-ID: 922ceb47-b357-4a5e-b470-fdc0b4bbf8a1
+2025-03-31 18:47:00.969 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:47:00.970 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [DELETE] /trainees/john | Status: 404 | Tx-ID: 922ceb47-b357-4a5e-b470-fdc0b4bbf8a1
+2025-03-31 18:47:00.976 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainees/john | Tx-ID: 9232628f-04cd-4f65-b019-a5370dcbe690
+2025-03-31 18:47:00.978 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:47:00.978 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainees/john | Status: 404 | Tx-ID: 9232628f-04cd-4f65-b019-a5370dcbe690
+2025-03-31 18:47:00.984 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/unassigned-trainers | Tx-ID: 1fb7fc28-6ff4-421d-b0fb-60a8078138a9
+2025-03-31 18:47:00.985 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/unassigned-trainers
+2025-03-31 18:47:00.986 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/unassigned-trainers | Status: 404 | Tx-ID: 1fb7fc28-6ff4-421d-b0fb-60a8078138a9
+2025-03-31 18:47:01.071 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 18:47:01.112 [main] INFO  c.TrainingTypeControllerTest - [] Starting TrainingTypeControllerTest using Java 21.0.6 with PID 17036 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:47:01.112 [main] INFO  c.TrainingTypeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:47:01.322 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:47:01.322 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:47:01.323 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:47:01.327 [main] INFO  c.TrainingTypeControllerTest - [] Started TrainingTypeControllerTest in 0.233 seconds (process running for 4.802)
+2025-03-31 18:47:01.332 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /training-types | Tx-ID: 1bd7ee75-803d-4d56-b237-ce307a5fa2db
+2025-03-31 18:47:01.340 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /training-types | Status: 200 | Tx-ID: 1bd7ee75-803d-4d56-b237-ce307a5fa2db
+2025-03-31 18:52:25.107 [background-preinit] INFO  o.h.validator.internal.util.Version - [] HV000001: Hibernate Validator 8.0.1.Final
+2025-03-31 18:52:25.136 [main] INFO  controller.TrainingControllerTest - [] Starting TrainingControllerTest using Java 21.0.6 with PID 8260 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:52:25.137 [main] INFO  controller.TrainingControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:52:26.101 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:52:26.101 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:52:26.102 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:52:26.121 [main] INFO  controller.TrainingControllerTest - [] Started TrainingControllerTest in 1.213 seconds (process running for 3.053)
+2025-03-31 18:52:26.211 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: fb404ce5-0175-442f-8171-b025dd1f4662
+2025-03-31 18:52:26.218 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:52:26.234 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: fb404ce5-0175-442f-8171-b025dd1f4662
+2025-03-31 18:52:26.257 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: caf47d3c-b5e1-448d-8aa8-bad2d6b20775
+2025-03-31 18:52:26.258 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:52:26.258 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: caf47d3c-b5e1-448d-8aa8-bad2d6b20775
+2025-03-31 18:52:26.267 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /training | Tx-ID: d83d1249-e250-4824-aed1-9e45461d2026
+2025-03-31 18:52:26.268 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: training
+2025-03-31 18:52:26.269 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /training | Status: 404 | Tx-ID: d83d1249-e250-4824-aed1-9e45461d2026
+2025-03-31 18:52:26.310 [main] INFO  controller.TrainerControllerTest - [] Starting TrainerControllerTest using Java 21.0.6 with PID 8260 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:52:26.311 [main] INFO  controller.TrainerControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:52:26.533 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:52:26.533 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:52:26.533 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 18:52:26.540 [main] INFO  controller.TrainerControllerTest - [] Started TrainerControllerTest in 0.253 seconds (process running for 3.473)
+2025-03-31 18:52:26.549 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1 | Tx-ID: d3a0c914-6577-4d03-b7c0-adf94c0cf4a7
+2025-03-31 18:52:26.551 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:52:26.553 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1 | Status: 404 | Tx-ID: d3a0c914-6577-4d03-b7c0-adf94c0cf4a7
+2025-03-31 18:52:26.569 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainers | Tx-ID: e443e1b5-6897-476e-af68-707c0cb58c3d
+2025-03-31 18:52:26.571 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers
+2025-03-31 18:52:26.571 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainers | Status: 404 | Tx-ID: e443e1b5-6897-476e-af68-707c0cb58c3d
+2025-03-31 18:52:26.580 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainers/trainer1 | Tx-ID: 1ee84786-6998-4848-9a65-a59574742a85
+2025-03-31 18:52:26.581 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:52:26.582 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainers/trainer1 | Status: 404 | Tx-ID: 1ee84786-6998-4848-9a65-a59574742a85
+2025-03-31 18:52:26.590 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainers/trainer1 | Tx-ID: 126c74e1-42c0-4347-8666-c905c9a7e5df
+2025-03-31 18:52:26.591 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1
+2025-03-31 18:52:26.592 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainers/trainer1 | Status: 404 | Tx-ID: 126c74e1-42c0-4347-8666-c905c9a7e5df
+2025-03-31 18:52:26.601 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainers/trainer1/trainings | Tx-ID: 558e28c2-ca0b-49cc-8c8d-c87d41c92b10
+2025-03-31 18:52:26.602 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainers/trainer1/trainings
+2025-03-31 18:52:26.603 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainers/trainer1/trainings | Status: 404 | Tx-ID: 558e28c2-ca0b-49cc-8c8d-c87d41c92b10
+2025-03-31 18:52:26.643 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee deletion blocked: invalid credentials for 'user1'
+2025-03-31 18:52:26.648 [main] WARN  com.rezi.rest.facade.Facade - [] Activation update failed for user 'user1' due to invalid credentials
+2025-03-31 18:52:26.652 [main] WARN  com.rezi.rest.facade.Facade - [] Trainer update failed due to incorrect credentials for user 'trainer1'
+2025-03-31 18:52:26.675 [main] WARN  com.rezi.rest.facade.Facade - [] Password update denied for user 'user1' due to incorrect current password
+2025-03-31 18:52:26.679 [main] WARN  com.rezi.rest.facade.Facade - [] Trainee update failed due to incorrect credentials for user 'user1'
+2025-03-31 18:52:26.691 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainee credentials for user 'user1'
+2025-03-31 18:52:26.695 [main] WARN  com.rezi.rest.facade.Facade - [] Access denied: invalid trainer credentials for user 'trainer1'
+2025-03-31 18:52:26.762 [main] INFO  c.rezi.rest.service.TrainerService - [] Create trainer
+2025-03-31 18:52:26.764 [main] WARN  c.rezi.rest.service.TrainerService - [] no user found
+2025-03-31 18:52:26.767 [main] INFO  c.rezi.rest.service.TrainerService - [] Updating trainer with username
+2025-03-31 18:52:26.769 [main] INFO  c.rezi.rest.service.TrainerService - [] select trainee with username
+2025-03-31 18:52:26.825 [main] INFO  c.rezi.rest.service.TrainingService - [] created Training
+2025-03-31 18:52:26.830 [main] WARN  c.rezi.rest.service.TrainingService - [] no user found
+2025-03-31 18:52:26.833 [main] INFO  c.rezi.rest.service.TrainingService - [] select trainee with username
+2025-03-31 18:52:26.858 [main] INFO  controller.TraineeControllerTest - [] Starting TraineeControllerTest using Java 21.0.6 with PID 8260 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:52:26.858 [main] INFO  controller.TraineeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:52:27.015 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:52:27.015 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:52:27.016 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 1 ms
+2025-03-31 18:52:27.020 [main] INFO  controller.TraineeControllerTest - [] Started TraineeControllerTest in 0.176 seconds (process running for 3.952)
+2025-03-31 18:52:27.027 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PUT] /trainees/john | Tx-ID: d4026ae4-136f-4612-bc33-374a7ad3f21b
+2025-03-31 18:52:27.029 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:52:27.032 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PUT] /trainees/john | Status: 404 | Tx-ID: d4026ae4-136f-4612-bc33-374a7ad3f21b
+2025-03-31 18:52:27.038 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john | Tx-ID: 2f62c64a-737c-483e-9058-a8fbeccb95fc
+2025-03-31 18:52:27.040 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:52:27.041 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john | Status: 404 | Tx-ID: 2f62c64a-737c-483e-9058-a8fbeccb95fc
+2025-03-31 18:52:27.049 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [POST] /trainees | Tx-ID: 9d5b9300-d9af-46ff-8fb8-fdbbb40ad186
+2025-03-31 18:52:27.050 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees
+2025-03-31 18:52:27.051 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [POST] /trainees | Status: 404 | Tx-ID: 9d5b9300-d9af-46ff-8fb8-fdbbb40ad186
+2025-03-31 18:52:27.056 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/trainings | Tx-ID: 5a2ba4d0-cd12-432c-b921-3c0262e0e004
+2025-03-31 18:52:27.057 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/trainings
+2025-03-31 18:52:27.058 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/trainings | Status: 404 | Tx-ID: 5a2ba4d0-cd12-432c-b921-3c0262e0e004
+2025-03-31 18:52:27.064 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [DELETE] /trainees/john | Tx-ID: 0d2a1805-0212-4bdb-aa48-7802da160519
+2025-03-31 18:52:27.065 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:52:27.066 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [DELETE] /trainees/john | Status: 404 | Tx-ID: 0d2a1805-0212-4bdb-aa48-7802da160519
+2025-03-31 18:52:27.072 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [PATCH] /trainees/john | Tx-ID: 162db388-c4f3-458d-9fec-96d7f0f45d2a
+2025-03-31 18:52:27.074 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john
+2025-03-31 18:52:27.074 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [PATCH] /trainees/john | Status: 404 | Tx-ID: 162db388-c4f3-458d-9fec-96d7f0f45d2a
+2025-03-31 18:52:27.081 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /trainees/john/unassigned-trainers | Tx-ID: 1996397d-a1b0-401d-8be3-1defb6a60f4a
+2025-03-31 18:52:27.082 [main] ERROR c.r.r.e.GlobalExceptionHandler - [] Unknown path requested: trainees/john/unassigned-trainers
+2025-03-31 18:52:27.083 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /trainees/john/unassigned-trainers | Status: 404 | Tx-ID: 1996397d-a1b0-401d-8be3-1defb6a60f4a
+2025-03-31 18:52:27.169 [main] INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - [] Could not detect default configuration classes for test class [controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2025-03-31 18:52:27.205 [main] INFO  c.TrainingTypeControllerTest - [] Starting TrainingTypeControllerTest using Java 21.0.6 with PID 8260 (started by Rezus in C:\Users\Rezus\Desktop\REST)
+2025-03-31 18:52:27.205 [main] INFO  c.TrainingTypeControllerTest - [] No active profile set, falling back to 1 default profile: "default"
+2025-03-31 18:52:27.389 [main] INFO  o.s.b.t.m.w.SpringBootMockServletContext - [] Initializing Spring TestDispatcherServlet ''
+2025-03-31 18:52:27.389 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Initializing Servlet ''
+2025-03-31 18:52:27.389 [main] INFO  o.s.t.w.s.TestDispatcherServlet - [] Completed initialization in 0 ms
+2025-03-31 18:52:27.393 [main] INFO  c.TrainingTypeControllerTest - [] Started TrainingTypeControllerTest in 0.203 seconds (process running for 4.325)
+2025-03-31 18:52:27.397 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] → Incoming request: [GET] /training-types | Tx-ID: e5b1281f-c4c7-408a-8786-ff54e4d68849
+2025-03-31 18:52:27.405 [main] INFO  c.r.r.logging.RestLoggingInterceptor - [] ✓ Request completed: [GET] /training-types | Status: 200 | Tx-ID: e5b1281f-c4c7-408a-8786-ff54e4d68849
