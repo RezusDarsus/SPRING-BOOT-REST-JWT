@@ -1,7 +1,6 @@
 package controller;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.rezi.rest.api.AuthController;
 import com.rezi.rest.api.TraineeController;
 import com.rezi.rest.models.trainee.ActivateUserRequest;
 import com.rezi.rest.models.trainee.TraineeProfileResponse;
@@ -27,7 +26,7 @@ import java.util.*;
 import static org.mockito.ArgumentMatchers.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
-@WebMvcTest(controllers = AuthController.class)
+@WebMvcTest(controllers = TraineeController.class)
 @ContextConfiguration(classes = com.rezi.rest.Main.class)
 class TraineeControllerTest {
 

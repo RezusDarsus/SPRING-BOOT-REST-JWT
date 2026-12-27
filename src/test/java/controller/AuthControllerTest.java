@@ -17,6 +17,7 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 @WebMvcTest(AuthController.class)
+@org.springframework.test.context.ContextConfiguration(classes = com.rezi.rest.Main.class)
 class AuthControllerTest {
 
     @Autowired private MockMvc mockMvc;
@@ -33,7 +34,7 @@ class AuthControllerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isOk())
-                .andExpect(content().string("Login successful"));
+                .andExpect(content().string("Login completed successfully"));
     }
 
     @Test
@@ -45,7 +46,7 @@ class AuthControllerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isUnauthorized())
-                .andExpect(content().string("Invalid username or password"));
+                .andExpect(content().string("Username or password is incorrect"));
     }
 
     @Test
@@ -57,7 +58,7 @@ class AuthControllerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isOk())
-                .andExpect(content().string("Password changed successfully"));
+                .andExpect(content().string("Password has been updated"));
     }
 
     @Test
@@ -70,6 +71,6 @@ class AuthControllerTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content(objectMapper.writeValueAsString(request)))
                 .andExpect(status().isBadRequest())
-                .andExpect(content().string("Old password is incorrect"));
+                .andExpect(content().string("Error: Old password is incorrect"));
     }
 }

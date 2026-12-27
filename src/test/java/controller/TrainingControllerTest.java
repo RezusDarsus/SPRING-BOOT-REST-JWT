@@ -1,7 +1,6 @@
 package controller;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.rezi.rest.api.AuthController;
 import com.rezi.rest.api.TrainingController;
 import com.rezi.rest.models.training.AddTrainingRequest;
 import com.rezi.rest.service.TrainingService;
@@ -19,7 +18,7 @@ import java.time.LocalDate;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
-@WebMvcTest(controllers = AuthController.class)
+@WebMvcTest(controllers = TrainingController.class)
 @ContextConfiguration(classes = com.rezi.rest.Main.class)
 class TrainingControllerTest {
 

@@ -1,6 +1,5 @@
 package controller;
 
-import com.rezi.rest.api.AuthController;
 import com.rezi.rest.api.TrainingTypeController;
 import com.rezi.rest.entity.TrainingType;
 import com.rezi.rest.repository.TrainingTypeRepo;

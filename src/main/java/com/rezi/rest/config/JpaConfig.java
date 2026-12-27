@@ -24,8 +24,8 @@ public class JpaConfig {
         DriverManagerDataSource dataSource = new DriverManagerDataSource();
         dataSource.setDriverClassName("org.postgresql.Driver");
         dataSource.setUrl("jdbc:postgresql://localhost:5432/gym");
-        dataSource.setUsername("admin");
-        dataSource.setPassword("admin");
+        dataSource.setUsername(System.getenv("GYM_DB_USERNAME"));
+        dataSource.setPassword(System.getenv("GYM_DB_PASSWORD"));
         return dataSource;
     }
 
