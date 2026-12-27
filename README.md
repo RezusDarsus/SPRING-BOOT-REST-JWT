@@ -1,6 +1,8 @@
 # Gym Management API
 
-A Spring Boot REST service for trainer and trainee registration, profile management and training sessions. This is the current implementation in the [gym project series](https://github.com/RezusDarsus/Gym-Crm).
+> **Archived.** Development continues in [Gym-Crm](https://github.com/RezusDarsus/Gym-Crm). See the [REST API module](https://github.com/RezusDarsus/Gym-Crm/tree/main/api) for setup, endpoints and tests. This repository preserves the standalone version.
+
+A Spring Boot REST service for trainer and trainee registration, profile management and training sessions.
 
 **Local learning project.** Despite the repository name, this revision checks passwords directly and issues no JWT. Use disposable local data. Password storage and request authentication need redesign before deployment.
 
